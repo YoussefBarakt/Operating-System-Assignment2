@@ -1,0 +1,28 @@
+What is PID?
+PID = Process ID, a unique number assigned to each running process.
+
+What is fork?
+fork() creates a new process.
+Parent process receives the child's PID.
+Child process receives 0.
+
+Why use fork?
+To execute two tasks simultaneously (parallel execution).
+
+What is a linker?
+A linker combines multiple object files or .c files into a single executable.
+
+What is a loader?
+A loader loads the program and its shared libraries into memory so it can run.
+
+What is ldd?
+ldd shows the dynamic libraries that a program depends on.
+
+How to run a background process?
+Use '&' at the end of a command, e.g., sleep 200 &
+
+How to stop, resume, or kill a process?
+- stop: kill -STOP <PID>
+- resume: kill -CONT <PID>
+- terminate: kill <PID>
+
